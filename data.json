@@ -1,42 +1,42 @@
 {
-  "generated_at_ct": "2026-12-03T06:39:17.377653-06:00",
+  "generated_at_ct": "2026-12-04T02:10:09.564504-06:00",
   "current": {
-    "elevation_ft_msl": 680.89,
-    "time_ct": "2026-12-03T06:35:01-06:00",
-    "time_label": "Dec 3, 2026, 6:35 AM CST",
+    "elevation_ft_msl": 680.99,
+    "time_ct": "2026-12-04T02:05:01-06:00",
+    "time_label": "Dec 4, 2026, 2:05 AM CST",
     "percent_full": 100.0,
-    "storage_acft": 1112983.0,
-    "below_full_ft": 0.11,
+    "storage_acft": 1115076.0,
+    "below_full_ft": 0.01,
     "site": "Mansfield Dam (LCRA site 3963)"
   },
   "changes": {
     "vs_1d": {
       "days": 1,
-      "then_elevation_ft_msl": 680.9,
-      "then_time_ct": "2026-12-02T06:35:01-06:00",
-      "then_time_label": "Dec 2, 2026, 6:35 AM CST",
+      "then_elevation_ft_msl": 680.88,
+      "then_time_ct": "2026-12-03T02:05:02-06:00",
+      "then_time_label": "Dec 3, 2026, 2:05 AM CST",
       "offset_minutes": 0.0,
-      "change_ft": -0.01
+      "change_ft": 0.11
     },
     "vs_7d": {
       "days": 7,
-      "then_elevation_ft_msl": 681.02,
-      "then_time_ct": "2026-11-26T06:35:00-06:00",
-      "then_time_label": "Nov 26, 2026, 6:35 AM CST",
+      "then_elevation_ft_msl": 681.0,
+      "then_time_ct": "2026-11-27T02:05:02-06:00",
+      "then_time_label": "Nov 27, 2026, 2:05 AM CST",
       "offset_minutes": 0.0,
-      "change_ft": -0.13
+      "change_ft": -0.01
     },
     "vs_30d": {
       "days": 30,
-      "then_elevation_ft_msl": 677.18,
-      "then_time_ct": "2026-11-03T06:35:01-06:00",
-      "then_time_label": "Nov 3, 2026, 6:35 AM CST",
+      "then_elevation_ft_msl": 677.2,
+      "then_time_ct": "2026-11-04T02:05:01-06:00",
+      "then_time_label": "Nov 4, 2026, 2:05 AM CST",
       "offset_minutes": 0.0,
-      "change_ft": 3.71
+      "change_ft": 3.79
     },
     "since_midnight": {
       "midnight_ft_msl": 680.91,
-      "change_ft": -0.02
+      "change_ft": 0.08
     },
     "method": "Same-time-of-day comparison from LCRA Hydromet 5-minute readings at Mansfield Dam, not the midnight values in LakeLevelsRR.csv."
   },
@@ -44,54 +44,54 @@
     "ok": true,
     "source": "https://www.lcra.org/water/flood/",
     "source_label": "lcra.org/water/flood",
-    "fetched_at_ct": "2026-12-03T06:39:17.638700-06:00",
+    "fetched_at_ct": "2026-12-04T02:10:10.060849-06:00",
     "situation_as_of": "as of 11/11/2026 6:49 pm",
     "situation_level": "Increased Awareness",
     "situation_text": "Floodgates at Wirtz and Starcke dams are now closed, and no floodgate operations are underway. LCRA continues to release storm runoff through hydroelectric generation at one or more Highland Lakes dams.\n\nWith more rain forecast this weekend, conditions remain dynamic, and LCRA may need to open floodgates in the coming days.",
-    "travis_forecast_as_of": "as of 12/3/26 at 6:30 AM",
+    "travis_forecast_as_of": "as of 12/4/26 at 1:55 AM",
     "travis_forecast": "Please see the River Operations Report for current forecasts for Lake Travis.",
     "mansfield_gates": "No gate operations to pass floodwaters are expected",
-    "mansfield_gates_as_of": "as of 12/3/26 at 6:30 AM",
+    "mansfield_gates_as_of": "as of 12/4/26 at 1:55 AM",
     "gates": [
       {
         "dam": "Buchanan Dam / Lake Buchanan",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Inks Dam / Inks Lake",
         "status": "Flow over the spillway is not expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Wirtz Dam / Lake LBJ",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Starcke Dam / Lake Marble Falls",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Mansfield Dam / Lake Travis",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Tom Miller Dam / Lake Austin",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Bastrop Dam / Lake Bastrop",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:25 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       }
     ]
   },
   "forecast": {
-    "as_of_label": "as of 12/3/26 at 6:30 AM",
+    "as_of_label": "as of 12/4/26 at 1:55 AM",
     "text": "Please see the River Operations Report for current forecasts for Lake Travis.",
     "situation": "Floodgates at Wirtz and Starcke dams are now closed, and no floodgate operations are underway. LCRA continues to release storm runoff through hydroelectric generation at one or more Highland Lakes dams.\n\nWith more rain forecast this weekend, conditions remain dynamic, and LCRA may need to open floodgates in the coming days.",
     "situation_level": "Increased Awareness",
@@ -100,37 +100,37 @@
       {
         "dam": "Buchanan Dam / Lake Buchanan",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Inks Dam / Inks Lake",
         "status": "Flow over the spillway is not expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Wirtz Dam / Lake LBJ",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Starcke Dam / Lake Marble Falls",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Mansfield Dam / Lake Travis",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Tom Miller Dam / Lake Austin",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:30 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       },
       {
         "dam": "Bastrop Dam / Lake Bastrop",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/3/26 at 6:25 AM"
+        "as_of": "as of 12/4/26 at 1:55 AM"
       }
     ],
     "source": "https://www.lcra.org/water/flood/",
@@ -3424,7 +3424,7 @@
       },
       {
         "d": "2026-12-03",
-        "e": 680.92
+        "e": 680.93
       }
     ],
     "90d": [
@@ -3786,7 +3786,7 @@
       },
       {
         "d": "2026-12-03",
-        "e": 680.92
+        "e": 680.93
       }
     ],
     "1y": [
@@ -5248,7 +5248,7 @@
       },
       {
         "d": "2026-12-03",
-        "e": 680.92
+        "e": 680.93
       }
     ],
     "5y": [
@@ -12554,7 +12554,7 @@
       },
       {
         "d": "2026-12-03",
-        "e": 680.92
+        "e": 680.93
       }
     ],
     "all": [
@@ -17341,7 +17341,7 @@
       680.94,
       680.9,
       680.9,
-      680.92,
+      680.93,
       null,
       null,
       null,
@@ -21119,12 +21119,12 @@
     {
       "date": "2026-12-03",
       "year": 2026,
-      "elevation_ft_msl": 680.92,
+      "elevation_ft_msl": 680.93,
       "percent_full": 99.9,
       "is_this_year": true
     }
   ],
-  "same_date_note": "TWDB daily average elevation on December 3 of each year. Today's live LCRA reading is 680.89 ft; the TWDB figure for today is a daily average and may differ, especially while the lake is rising or falling quickly.",
+  "same_date_note": "TWDB daily average elevation on December 3 of each year. Today's live LCRA reading is 680.99 ft; the TWDB figure for today is a daily average and may differ, especially while the lake is rising or falling quickly.",
   "rises_2026": [
     {
       "id": "november",
@@ -21147,11 +21147,11 @@
       "start_time": "2026-11-09T16:20:01-06:00",
       "start_label": "Nov 9, 2026, 4:20 PM CST",
       "start_ft": 677.35,
-      "end_time": "2026-12-03T06:35:01-06:00",
-      "end_label": "Dec 3, 2026, 6:35 AM CST",
-      "end_ft": 680.89,
-      "rise_ft": 3.54,
-      "days": 23.59,
+      "end_time": "2026-12-04T02:05:01-06:00",
+      "end_label": "Dec 4, 2026, 2:05 AM CST",
+      "end_ft": 680.99,
+      "rise_ft": 3.64,
+      "days": 24.41,
       "rate_ft_per_day": 0.15,
       "peak_24h": {
         "ft": 2.77,
