@@ -1,141 +1,62 @@
 {
-  "generated_at_ct": "2026-12-06T19:26:54.609554-06:00",
+  "generated_at_ct": "2026-12-07T04:19:58.133853-06:00",
   "current": {
-    "elevation_ft_msl": 680.93,
-    "time_ct": "2026-12-06T19:25:09-06:00",
-    "time_label": "Dec 6, 2026, 7:25 PM CST",
+    "elevation_ft_msl": 680.94,
+    "time_ct": "2026-12-07T04:15:02-06:00",
+    "time_label": "Dec 7, 2026, 4:15 AM CST",
     "percent_full": 100.0,
-    "storage_acft": 1113554.0,
-    "below_full_ft": 0.07,
+    "storage_acft": 1113934.0,
+    "below_full_ft": 0.06,
     "site": "Mansfield Dam (LCRA site 3963)"
   },
   "changes": {
     "vs_1d": {
       "days": 1,
       "then_elevation_ft_msl": 680.99,
-      "then_time_ct": "2026-12-05T19:25:07-06:00",
-      "then_time_label": "Dec 5, 2026, 7:25 PM CST",
+      "then_time_ct": "2026-12-06T04:15:00-06:00",
+      "then_time_label": "Dec 6, 2026, 4:15 AM CST",
       "offset_minutes": 0.0,
-      "change_ft": -0.06
+      "change_ft": -0.05
     },
     "vs_7d": {
       "days": 7,
       "then_elevation_ft_msl": 680.93,
-      "then_time_ct": "2026-11-29T19:25:09-06:00",
-      "then_time_label": "Nov 29, 2026, 7:25 PM CST",
+      "then_time_ct": "2026-11-30T04:15:01-06:00",
+      "then_time_label": "Nov 30, 2026, 4:15 AM CST",
       "offset_minutes": 0.0,
-      "change_ft": 0.0
+      "change_ft": 0.01
     },
     "vs_30d": {
       "days": 30,
       "then_elevation_ft_msl": 677.12,
-      "then_time_ct": "2026-11-06T19:25:08-06:00",
-      "then_time_label": "Nov 6, 2026, 7:25 PM CST",
+      "then_time_ct": "2026-11-07T04:15:02-06:00",
+      "then_time_label": "Nov 7, 2026, 4:15 AM CST",
       "offset_minutes": 0.0,
-      "change_ft": 3.81
+      "change_ft": 3.82
     },
     "since_midnight": {
-      "midnight_ft_msl": 680.97,
-      "change_ft": -0.04
+      "midnight_ft_msl": 680.92,
+      "change_ft": 0.02
     },
     "method": "Same-time-of-day comparison from LCRA Hydromet 5-minute readings at Mansfield Dam, not the midnight values in LakeLevelsRR.csv."
   },
   "lcra_note": {
-    "ok": true,
+    "ok": false,
     "source": "https://www.lcra.org/water/flood/",
     "source_label": "lcra.org/water/flood",
-    "fetched_at_ct": "2026-12-06T19:26:54.864491-06:00",
-    "situation_as_of": "as of 11/11/2026 6:49 pm",
-    "situation_level": "Increased Awareness",
-    "situation_text": "Floodgates at Wirtz and Starcke dams are now closed, and no floodgate operations are underway. LCRA continues to release storm runoff through hydroelectric generation at one or more Highland Lakes dams.\n\nWith more rain forecast this weekend, conditions remain dynamic, and LCRA may need to open floodgates in the coming days.",
-    "travis_forecast_as_of": "as of 12/6/26 at 7:10 PM",
-    "travis_forecast": "Please see the River Operations Report for current forecasts for Lake Travis.",
-    "mansfield_gates": "No gate operations to pass floodwaters are expected",
-    "mansfield_gates_as_of": "as of 12/6/26 at 7:10 PM",
-    "gates": [
-      {
-        "dam": "Buchanan Dam / Lake Buchanan",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Inks Dam / Inks Lake",
-        "status": "Flow over the spillway is not expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Wirtz Dam / Lake LBJ",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Starcke Dam / Lake Marble Falls",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Mansfield Dam / Lake Travis",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Tom Miller Dam / Lake Austin",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Bastrop Dam / Lake Bastrop",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      }
-    ]
+    "fetched_at_ct": "2026-12-07T04:19:58.415691-06:00",
+    "error": "Could not fetch https://www.lcra.org/water/flood/: HTTP Error 520: <none>"
   },
   "forecast": {
-    "as_of_label": "as of 12/6/26 at 7:10 PM",
-    "text": "Please see the River Operations Report for current forecasts for Lake Travis.",
-    "situation": "Floodgates at Wirtz and Starcke dams are now closed, and no floodgate operations are underway. LCRA continues to release storm runoff through hydroelectric generation at one or more Highland Lakes dams.\n\nWith more rain forecast this weekend, conditions remain dynamic, and LCRA may need to open floodgates in the coming days.",
-    "situation_level": "Increased Awareness",
-    "situation_as_of": "as of 11/11/2026 6:49 pm",
-    "gates": [
-      {
-        "dam": "Buchanan Dam / Lake Buchanan",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Inks Dam / Inks Lake",
-        "status": "Flow over the spillway is not expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Wirtz Dam / Lake LBJ",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Starcke Dam / Lake Marble Falls",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Mansfield Dam / Lake Travis",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Tom Miller Dam / Lake Austin",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      },
-      {
-        "dam": "Bastrop Dam / Lake Bastrop",
-        "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/6/26 at 7:10 PM"
-      }
-    ],
+    "as_of_label": "",
+    "text": "",
+    "situation": "",
+    "situation_level": "",
+    "situation_as_of": "",
+    "gates": [],
     "source": "https://www.lcra.org/water/flood/",
-    "fetched": true,
-    "error": null
+    "fetched": false,
+    "error": "Could not fetch https://www.lcra.org/water/flood/: HTTP Error 520: <none>"
   },
   "thresholds": {
     "full_pool_ft_msl": 681.0,
@@ -155,8 +76,8 @@
   "flood_stage_note": "The 700 ft line is included because it was requested as a reference. It sits in LCRA's flood pool (681–714 ft) and is not a verified official LCRA “flood stage.” LCRA uses “flood stage” as an NWS / local term, not as a 700 ft gauge at Mansfield Dam. Official marked levels are conservation / full pool at 681 ft and the overflow spillway / top of flood pool at 714 ft.",
   "climatology": {
     "start": "1943-01-01",
-    "end": "2026-12-06",
-    "note": "Typical seasonal levels use TWDB daily averages from 1943-01-01 through 2026-12-06. 1940–1941 filling years are excluded because the reservoir was still coming into service and TWDB values fall below LCRA's official 1951 record low (614.18 ft). 1942 is also set aside: that year has only 101 sparse month-end values, not a continuous daily record. Each calendar month's mean, median, and 10th/90th percentiles are computed from that month's yearly mean elevation, so each year counts equally.",
+    "end": "2026-12-07",
+    "note": "Typical seasonal levels use TWDB daily averages from 1943-01-01 through 2026-12-07. 1940–1941 filling years are excluded because the reservoir was still coming into service and TWDB values fall below LCRA's official 1951 record low (614.18 ft). 1942 is also set aside: that year has only 101 sparse month-end values, not a continuous daily record. Each calendar month's mean, median, and 10th/90th percentiles are computed from that month's yearly mean elevation, so each year counts equally.",
     "monthly": [
       {
         "month": 1,
@@ -373,8 +294,8 @@
         "n": 30
       },
       "12": {
-        "mean": 680.93,
-        "n": 6
+        "mean": 680.94,
+        "n": 7
       }
     },
     "doy": [
@@ -3100,10 +3021,10 @@
       },
       {
         "md": "12-07",
-        "n": 83,
-        "mean": 665.26,
-        "median": 668.83,
-        "p10": 638.32,
+        "n": 84,
+        "mean": 665.45,
+        "median": 669.19,
+        "p10": 638.4,
         "p90": 681.15
       },
       {
@@ -3307,10 +3228,6 @@
   "series": {
     "30d": [
       {
-        "d": "2026-11-07",
-        "e": 677.12
-      },
-      {
         "d": "2026-11-08",
         "e": 677.19
       },
@@ -3425,13 +3342,13 @@
       {
         "d": "2026-12-06",
         "e": 680.99
+      },
+      {
+        "d": "2026-12-07",
+        "e": 680.97
       }
     ],
     "90d": [
-      {
-        "d": "2026-09-08",
-        "e": 677.34
-      },
       {
         "d": "2026-09-09",
         "e": 677.21
@@ -3787,13 +3704,13 @@
       {
         "d": "2026-12-06",
         "e": 680.99
+      },
+      {
+        "d": "2026-12-07",
+        "e": 680.97
       }
     ],
     "1y": [
-      {
-        "d": "2025-12-07",
-        "e": 668.23
-      },
       {
         "d": "2025-12-08",
         "e": 668.2
@@ -5249,13 +5166,13 @@
       {
         "d": "2026-12-06",
         "e": 680.99
+      },
+      {
+        "d": "2026-12-07",
+        "e": 680.97
       }
     ],
     "5y": [
-      {
-        "d": "2021-12-07",
-        "e": 662.36
-      },
       {
         "d": "2021-12-08",
         "e": 662.32
@@ -12555,6 +12472,10 @@
       {
         "d": "2026-12-06",
         "e": 680.99
+      },
+      {
+        "d": "2026-12-07",
+        "e": 680.97
       }
     ],
     "all": [
@@ -16632,7 +16553,7 @@
       },
       {
         "d": "2026-12-01",
-        "e": 680.93
+        "e": 680.94
       }
     ]
   },
@@ -17345,7 +17266,7 @@
       680.94,
       680.94,
       680.99,
-      null,
+      680.97,
       null,
       null,
       null,
@@ -21047,84 +20968,84 @@
   },
   "same_date": [
     {
-      "date": "2016-12-06",
+      "date": "2016-12-07",
       "year": 2016,
-      "elevation_ft_msl": 681.72,
+      "elevation_ft_msl": 681.88,
       "percent_full": 100.0,
       "is_this_year": false
     },
     {
-      "date": "2017-12-06",
+      "date": "2017-12-07",
       "year": 2017,
-      "elevation_ft_msl": 669.51,
-      "percent_full": 81.6,
+      "elevation_ft_msl": 669.55,
+      "percent_full": 81.7,
       "is_this_year": false
     },
     {
-      "date": "2018-12-06",
+      "date": "2018-12-07",
       "year": 2018,
-      "elevation_ft_msl": 681.08,
+      "elevation_ft_msl": 681.23,
       "percent_full": 100.0,
       "is_this_year": false
     },
     {
-      "date": "2019-12-06",
+      "date": "2019-12-07",
       "year": 2019,
-      "elevation_ft_msl": 670.42,
-      "percent_full": 82.8,
+      "elevation_ft_msl": 670.35,
+      "percent_full": 82.7,
       "is_this_year": false
     },
     {
-      "date": "2020-12-06",
+      "date": "2020-12-07",
       "year": 2020,
-      "elevation_ft_msl": 659.45,
-      "percent_full": 67.6,
+      "elevation_ft_msl": 659.4,
+      "percent_full": 67.5,
       "is_this_year": false
     },
     {
-      "date": "2021-12-06",
+      "date": "2021-12-07",
       "year": 2021,
-      "elevation_ft_msl": 662.37,
+      "elevation_ft_msl": 662.36,
       "percent_full": 71.4,
       "is_this_year": false
     },
     {
-      "date": "2022-12-06",
+      "date": "2022-12-07",
       "year": 2022,
       "elevation_ft_msl": 640.55,
       "percent_full": 46.4,
       "is_this_year": false
     },
     {
-      "date": "2023-12-06",
+      "date": "2023-12-07",
       "year": 2023,
-      "elevation_ft_msl": 631.49,
+      "elevation_ft_msl": 631.44,
       "percent_full": 38.1,
       "is_this_year": false
     },
     {
-      "date": "2024-12-06",
+      "date": "2024-12-07",
       "year": 2024,
-      "elevation_ft_msl": 638.17,
+      "elevation_ft_msl": 638.15,
       "percent_full": 44.1,
       "is_this_year": false
     },
     {
-      "date": "2025-12-06",
+      "date": "2025-12-07",
       "year": 2025,
-      "elevation_ft_msl": 668.25,
+      "elevation_ft_msl": 668.23,
       "percent_full": 79.6,
       "is_this_year": false
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "year": 2026,
-      "elevation_ft_msl": 680.99,
-      "percent_full": 100.0,
+      "elevation_ft_msl": 680.97,
+      "percent_full": 99.9,
       "is_this_year": true
     }
   ],
-  "same_date_note": "TWDB daily average elevation on December 6 of each year. Today's live LCRA reading is 680.93 ft; the TWDB figure for today is a daily average and may differ, especially while the lake is rising or falling quickly.",
+  "same_date_note": "TWDB daily average elevation on December 7 of each year. Today's live LCRA reading is 680.94 ft; the TWDB figure for today is a daily average and may differ, especially while the lake is rising or falling quickly.",
   "rises_2026": [
     {
       "id": "november",
@@ -21147,11 +21068,11 @@
       "start_time": "2026-11-09T16:20:01-06:00",
       "start_label": "Nov 9, 2026, 4:20 PM CST",
       "start_ft": 677.35,
-      "end_time": "2026-12-06T19:25:09-06:00",
-      "end_label": "Dec 6, 2026, 7:25 PM CST",
-      "end_ft": 680.93,
-      "rise_ft": 3.58,
-      "days": 27.13,
+      "end_time": "2026-12-07T04:15:02-06:00",
+      "end_label": "Dec 7, 2026, 4:15 AM CST",
+      "end_ft": 680.94,
+      "rise_ft": 3.59,
+      "days": 27.5,
       "rate_ft_per_day": 0.13,
       "peak_24h": {
         "ft": 2.77,
