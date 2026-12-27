@@ -1,42 +1,42 @@
 {
-  "generated_at_ct": "2026-12-27T09:50:55.309061-06:00",
+  "generated_at_ct": "2026-12-27T14:20:07.287365-06:00",
   "current": {
-    "elevation_ft_msl": 680.42,
-    "time_ct": "2026-12-27T09:50:01-06:00",
-    "time_label": "Dec 27, 2026, 9:50 AM CST",
+    "elevation_ft_msl": 680.35,
+    "time_ct": "2026-12-27T14:15:01-06:00",
+    "time_label": "Dec 27, 2026, 2:15 PM CST",
     "percent_full": 99.0,
-    "storage_acft": 1104071.0,
-    "below_full_ft": 0.58,
+    "storage_acft": 1102749.0,
+    "below_full_ft": 0.65,
     "site": "Mansfield Dam (LCRA site 3963)"
   },
   "changes": {
     "vs_1d": {
       "days": 1,
       "then_elevation_ft_msl": 680.38,
-      "then_time_ct": "2026-12-26T09:50:01-06:00",
-      "then_time_label": "Dec 26, 2026, 9:50 AM CST",
+      "then_time_ct": "2026-12-26T14:15:01-06:00",
+      "then_time_label": "Dec 26, 2026, 2:15 PM CST",
       "offset_minutes": 0.0,
-      "change_ft": 0.04
+      "change_ft": -0.03
     },
     "vs_7d": {
       "days": 7,
-      "then_elevation_ft_msl": 680.6,
-      "then_time_ct": "2026-12-20T09:50:01-06:00",
-      "then_time_label": "Dec 20, 2026, 9:50 AM CST",
+      "then_elevation_ft_msl": 680.56,
+      "then_time_ct": "2026-12-20T14:15:01-06:00",
+      "then_time_label": "Dec 20, 2026, 2:15 PM CST",
       "offset_minutes": 0.0,
-      "change_ft": -0.18
+      "change_ft": -0.21
     },
     "vs_30d": {
       "days": 30,
       "then_elevation_ft_msl": 680.96,
-      "then_time_ct": "2026-11-27T09:50:01-06:00",
-      "then_time_label": "Nov 27, 2026, 9:50 AM CST",
+      "then_time_ct": "2026-11-27T14:15:01-06:00",
+      "then_time_label": "Nov 27, 2026, 2:15 PM CST",
       "offset_minutes": 0.0,
-      "change_ft": -0.54
+      "change_ft": -0.61
     },
     "since_midnight": {
       "midnight_ft_msl": 680.4,
-      "change_ft": 0.02
+      "change_ft": -0.05
     },
     "method": "Same-time-of-day comparison from LCRA Hydromet 5-minute readings at Mansfield Dam, not the midnight values in LakeLevelsRR.csv."
   },
@@ -44,54 +44,54 @@
     "ok": true,
     "source": "https://www.lcra.org/water/flood/",
     "source_label": "lcra.org/water/flood",
-    "fetched_at_ct": "2026-12-27T09:50:55.766628-06:00",
+    "fetched_at_ct": "2026-12-27T14:20:07.688882-06:00",
     "situation_as_of": "as of 12/18/2026 3:16 pm",
     "situation_level": "Increased Awareness",
     "situation_text": "No flooding is expected at this time, but heavy rain could change things quickly. Where it rains matters.",
-    "travis_forecast_as_of": "as of 12/27/26 at 9:35 AM",
+    "travis_forecast_as_of": "as of 12/27/26 at 2:05 PM",
     "travis_forecast": "Please see the River Operations Report for current forecasts for Lake Travis.",
     "mansfield_gates": "No gate operations to pass floodwaters are expected",
-    "mansfield_gates_as_of": "as of 12/27/26 at 9:35 AM",
+    "mansfield_gates_as_of": "as of 12/27/26 at 2:05 PM",
     "gates": [
       {
         "dam": "Buchanan Dam / Lake Buchanan",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Inks Dam / Inks Lake",
         "status": "Flow over the spillway is not expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Wirtz Dam / Lake LBJ",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Starcke Dam / Lake Marble Falls",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Mansfield Dam / Lake Travis",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Tom Miller Dam / Lake Austin",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Bastrop Dam / Lake Bastrop",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:25 AM"
+        "as_of": "as of 12/27/26 at 1:55 PM"
       }
     ]
   },
   "forecast": {
-    "as_of_label": "as of 12/27/26 at 9:35 AM",
+    "as_of_label": "as of 12/27/26 at 2:05 PM",
     "text": "Please see the River Operations Report for current forecasts for Lake Travis.",
     "situation": "No flooding is expected at this time, but heavy rain could change things quickly. Where it rains matters.",
     "situation_level": "Increased Awareness",
@@ -100,37 +100,37 @@
       {
         "dam": "Buchanan Dam / Lake Buchanan",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Inks Dam / Inks Lake",
         "status": "Flow over the spillway is not expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Wirtz Dam / Lake LBJ",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Starcke Dam / Lake Marble Falls",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Mansfield Dam / Lake Travis",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Tom Miller Dam / Lake Austin",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:35 AM"
+        "as_of": "as of 12/27/26 at 2:05 PM"
       },
       {
         "dam": "Bastrop Dam / Lake Bastrop",
         "status": "No gate operations to pass floodwaters are expected",
-        "as_of": "as of 12/27/26 at 9:25 AM"
+        "as_of": "as of 12/27/26 at 1:55 PM"
       }
     ],
     "source": "https://www.lcra.org/water/flood/",
@@ -21124,7 +21124,7 @@
       "is_this_year": true
     }
   ],
-  "same_date_note": "TWDB daily average elevation on December 27 of each year. Today's live LCRA reading is 680.42 ft; the TWDB figure for today is a daily average and may differ, especially while the lake is rising or falling quickly.",
+  "same_date_note": "TWDB daily average elevation on December 27 of each year. Today's live LCRA reading is 680.35 ft; the TWDB figure for today is a daily average and may differ, especially while the lake is rising or falling quickly.",
   "rises_2026": [
     {
       "id": "november",
@@ -21147,11 +21147,11 @@
       "start_time": "2026-11-09T16:20:01-06:00",
       "start_label": "Nov 9, 2026, 4:20 PM CST",
       "start_ft": 677.35,
-      "end_time": "2026-12-27T09:50:01-06:00",
-      "end_label": "Dec 27, 2026, 9:50 AM CST",
-      "end_ft": 680.42,
-      "rise_ft": 3.07,
-      "days": 47.73,
+      "end_time": "2026-12-27T14:15:01-06:00",
+      "end_label": "Dec 27, 2026, 2:15 PM CST",
+      "end_ft": 680.35,
+      "rise_ft": 3.0,
+      "days": 47.91,
       "rate_ft_per_day": 0.06,
       "peak_24h": {
         "ft": 2.77,
